@@ -158,8 +158,3 @@ Potential development directions include:
 - Additional automated reporting functions.
 - Further optimization of VBA modules and data management.
 
-## Author
-
-**Ada Wang**
-
-[GitHub Profile](https://github.com/adawangfr-pixel)
