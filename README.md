@@ -23,17 +23,13 @@ The central interface provides an overview of personal finances, including accou
 
 An interactive questionnaire collects information about users' financial habits and available cash to generate personalized financial parameters and budget thresholds.
 
-<p align="center">
-  <img src="captures/Financial-Profile-Quiz.webp" width="380" alt="Financial Profile Questionnaire">
-</p>
+![Financial Profile Questionnaire](captures/Financial-Profile-Quiz.png)
 
 ### 2.3 Transaction Management
 
 An interactive VBA UserForm allows users to record income and expenses by specifying the date, amount, transaction type, account, category, and comments.
 
-<p align="center">
-  <img src="captures/Transaction-Management.webp" width="380" alt="Transaction Entry Form">
-</p>
+![Transaction Entry Form](captures/Transaction-Management.png)
 
 ### 2.4 Budget Management
 
