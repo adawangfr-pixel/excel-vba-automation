@@ -11,16 +11,61 @@ The application combines interactive VBA forms, personalized financial profiling
 
 Its main objective is to make everyday financial management more structured and accessible while reducing repetitive manual operations.
 
-## 2. Core Features
+## 2. Application Preview
 
-### 2.1 Personalized Financial Profiling
+### 2.1 Main Dashboard
+
+The central interface provides an overview of personal finances, including account information, monthly budgets, expense distribution, and financial analysis.
+
+![Petit Sou Main Dashboard](captures/Main-Dashboard.png)
+
+### 2.2 Personalized Financial Profile
+
+An interactive questionnaire collects information about users' financial habits and available cash to generate personalized financial parameters and budget thresholds.
+
+<p align="center">
+  <img src="captures/Financial-Profile-Quiz.webp" width="380" alt="Financial Profile Questionnaire">
+</p>
+
+### 2.3 Transaction Management
+
+An interactive VBA UserForm allows users to record income and expenses by specifying the date, amount, transaction type, account, category, and comments.
+
+<p align="center">
+  <img src="captures/Transaction-Management.webp" width="380" alt="Transaction Entry Form">
+</p>
+
+### 2.4 Budget Management
+
+Users can configure monthly budgets by category and review the allocation of their financial resources through detailed tables and automatically generated charts.
+
+<p align="center">
+  <img src="captures/Budget-Management.png" width="520" alt="Monthly Budget Management">
+</p>
+
+### 2.5 Monthly Financial Reporting
+
+The monthly analysis interface provides:
+- Remaining budget summaries.
+- Number of categories exceeding or approaching budget thresholds.
+- Personalized financial recommendations.
+- Expense distribution charts.
+- Remaining budget visualization by category.
+
+<p align="center">
+  <img src="captures/Monthly-Financial-Report.png" width="520" alt="Monthly Financial Report">
+</p>
+
+## 3. Core Features
+
+### 3.1 Personalized Financial Profiling
 
 - Interactive financial questionnaire.
 - Profile scoring based on user responses.
 - Personalized budget warning and alert thresholds.
 - Recommended budget calculation based on available cash.
 
-### 2.2 Income & Expense Management
+### 3.2 Income & Expense Management
 
 - Interactive transaction entry forms.
 - Income and expense classification.
@@ -28,21 +73,21 @@ Its main objective is to make everyday financial management more structured and 
 - Date and amount validation.
 - Automatic recording in dedicated financial data worksheets.
 
-### 2.3 Dynamic Budget Management
+### 3.3 Dynamic Budget Management
 
 - Monthly budget configuration by category.
 - Automatic calculation of total monthly budgets.
 - Comparison between planned budgets and available cash.
 - Budget validation against personalized financial thresholds.
 
-### 2.4 Automated Budget Alerts
+### 3.4 Automated Budget Alerts
 
 - Monitoring of cumulative monthly expenses by category.
 - Comparison between actual spending and allocated budgets.
 - Personalized warning and alert thresholds.
-- Interactive notifications when spending approaches or exceeds budget limits.
+- Notifications when spending approaches or exceeds budget limits.
 
-### 2.5 Monthly Financial Reporting
+### 3.5 Monthly Financial Reporting
 
 - Month-based expense and budget selection.
 - Automatic extraction of relevant financial records.
@@ -50,14 +95,14 @@ Its main objective is to make everyday financial management more structured and 
 - Budget distribution analysis.
 - Dynamically generated pie charts.
 
-### 2.6 Automated Dashboard & Reminders
+### 3.6 Automated Dashboard & Reminders
 
-- Daily date-based dashboard updates.
+- Date-based dashboard updates.
 - Monthly progress visualization.
 - Financial management reminders.
 - Centralized access to transaction, budget, and reporting functions.
 
-## 3. Application Architecture
+## 4. Application Architecture
 
 The application is organized into three main VBA modules and five interactive UserForms.
 
@@ -72,7 +117,7 @@ The application is organized into three main VBA modules and five interactive Us
 | `UserForm_DetailBudget` | Monthly budget reporting interface. |
 | `UserForm_DetailExpense` | Monthly expense reporting interface. |
 
-## 4. Workbook Data Structure
+## 5. Workbook Data Structure
 
 | Worksheet | Role |
 |---|---|
@@ -83,7 +128,7 @@ The application is organized into three main VBA modules and five interactive Us
 | `User_Profile` | Personalized financial parameters. |
 | `cat_old` | Legacy category reference data. |
 
-## 5. Technology Stack
+## 6. Technology Stack
 
 - **Microsoft Excel** — Application interface and financial data management.
 - **VBA (Visual Basic for Applications)** — Workflow automation and application logic.
@@ -92,7 +137,7 @@ The application is organized into three main VBA modules and five interactive Us
 - **Excel Chart Objects** — Financial visualization and reporting.
 - **Scripting.Dictionary** — Category-based data aggregation.
 
-## 6. Getting Started
+## 7. Getting Started
 
 ### Requirements
 
@@ -112,10 +157,17 @@ The application is organized into three main VBA modules and five interactive Us
 
 **Note:** This application relies on VBA macros. Some automated functions may not work in Excel Online or spreadsheet applications without VBA support.
 
-## 7. Repository Structure
+## 8. Repository Structure
 
 ```text
 excel-vba-automation/
+│
+├── captures/
+│   ├── Main-Dashboard.png
+│   ├── Financial-Profile-Quiz.webp
+│   ├── Transaction-Management.webp
+│   ├── Budget-Management.png
+│   └── Monthly-Financial-Report.png
 │
 ├── VBA_Source/
 │   ├── Comptes_main.bas
@@ -137,7 +189,7 @@ excel-vba-automation/
 └── index.html
 ```
 
-## 8. Project Objectives
+## 9. Project Objectives
 
 Petit Sou demonstrates the application of VBA programming to a practical financial management scenario, focusing on:
 
@@ -148,7 +200,7 @@ Petit Sou demonstrates the application of VBA programming to a practical financi
 - Automated reporting and visualization.
 - Integration of user interaction with financial data processing.
 
-## 9. Future Improvements
+## 10. Future Improvements
 
 Potential development directions include:
 
@@ -158,3 +210,5 @@ Potential development directions include:
 - Additional automated reporting functions.
 - Further optimization of VBA modules and data management.
 
+
+[GitHub Profile](https://github.com/adawangfr-pixel)
